@@ -21,8 +21,8 @@ export class Clientes {
 
 openModalAddUser(){
   this.dialog.open(ModalFormUser, {
-    width: '700px',
-    height: '400px'
+    width: '800px',
+    height: '700px'
   })
 
 }
